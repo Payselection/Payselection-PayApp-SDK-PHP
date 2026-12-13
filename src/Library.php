@@ -51,7 +51,7 @@ class Library
     /**
      * @param string|null $filePath
      */
-    public function __construct(string $filePath = null)
+    public function __construct(?string $filePath = null)
     {
         $this->loadConfiguration($filePath);
     }
